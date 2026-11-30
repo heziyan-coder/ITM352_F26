@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Week Survival</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="start-container">
+
+        <p class="subtitle">A COLLEGE LIFE SIMULATION</p>
+
+        <h1>Final Week Survival</h1>
+
+        <p class="description">
+            14 days. Three courses. Endless decisions.
+            Can you survive your final weeks of college?
+        </p>
+
+        <form action="/start" method="POST">
+
+            <label>Enter your name</label>
+
+            <input type="text" name="player_name"
+                   placeholder="Your name" required>
+
+            {% if error %}
+                <p>{{ error }}</p>
+            {% endif %}
+
+            <button type="submit">New Game</button>
+
+        </form>
+
+        <button class="secondary" disabled>Load Game</button>
+
+        <p class="footer">
+            ITM 352 | Final Project
+        </p>
+
+    </div>
+
+</body>
+</html>

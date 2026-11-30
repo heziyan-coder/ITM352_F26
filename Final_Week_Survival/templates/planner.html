@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Week Survival</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="game-body">
+
+    <div class="game-container">
+
+        <header class="game-header">
+            <h1>FINAL WEEK SURVIVAL</h1>
+            <p>Day 1 / 14</p>
+        </header>
+
+        <div class="stats-bar">
+            <div>GPA: 3.00</div>
+            <div>Money: $200</div>
+            <div>Energy: 100</div>
+            <div>Happiness: 80</div>
+        </div>
+
+        <div class="campus-scene">
+            <img class="player-character"
+                 src="{{ url_for('static', filename='images/characters/' ~ character.avatar ~ '.png') }}"
+                 alt="Player">
+
+            <div class="player-name">
+                {{ player_name }}
+            </div>
+        </div>
+
+        <div class="dialogue-box">
+            <h3>Good morning, {{ player_name }}!</h3>
+            <p>Finals are coming. How will you spend your day?</p>
+        </div>
+
+        <h2>Daily Activities</h2>
+        <p>You have 8 hours available today.</p>
+
+        <div class="activity-grid">
+            <button type="button">Study</button>
+            <button type="button">Work</button>
+            <button type="button">Rest</button>
+            <button type="button">Socialize</button>
+        </div>
+
+        <button class="next-day" type="button">NEXT DAY</button>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Character Creation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="character-page">
+
+    <div class="character-panel">
+
+        <h1>CREATE YOUR CHARACTER</h1>
+        <p>Welcome, {{ player_name }}!</p>
+
+        <form action="/create_character" method="POST">
+
+            <input type="hidden" name="player_name" value="{{ player_name }}">
+            <input type="hidden" name="gender" id="gender" value="female">
+            <input type="hidden" name="avatar" id="avatar" value="female1">
+            <input type="hidden" name="hair_color" value="brown">
+            <input type="hidden" name="outfit" value="cream">
+
+            <div class="character-preview">
+                <img id="preview" src="/static/images/characters/female1.png">
+            </div>
+
+            <h3>Female Characters</h3>
+
+            <div class="character-options">
+                {% for i in range(1, 4) %}
+                <img src="/static/images/characters/female{{ i }}.png"
+                     onclick="selectCharacter('female{{ i }}', 'female', this)"
+                     class="avatar-option">
+                {% endfor %}
+            </div>
+
+            <h3>Male Characters</h3>
+
+            <div class="character-options">
+                {% for i in range(1, 4) %}
+                <img src="/static/images/characters/male{{ i }}.png"
+                     onclick="selectCharacter('male{{ i }}', 'male', this)"
+                     class="avatar-option">
+                {% endfor %}
+            </div>
+
+            <button type="submit">START ADVENTURE</button>
+
+        </form>
+
+        <a href="/">Back to Menu</a>
+
+    </div>
+
+    <script>
+        function selectCharacter(avatar, gender, element) {
+            document.getElementById("preview").src =
+                "/static/images/characters/" + avatar + ".png";
+
+            document.getElementById("gender").value = gender;
+            document.getElementById("avatar").value = avatar;
+
+            document.querySelectorAll(".avatar-option").forEach(img => {
+                img.classList.remove("selected");
+            });
+
+            element.classList.add("selected");
+        }
+
+        document.querySelector(".avatar-option").classList.add("selected");
+    </script>
+
+</body>
+</html>
