@@ -7,7 +7,7 @@ Japan Travel Challenge is a quiz website built with Python and Flask. Players ca
 1. Open the Assit3 folder in VS Code.
 2. Make sure Flask is installed.
 3. Run `python3 webapp.py` in the terminal.
-4. Open `http://127.0.0.1:5003` in a browser.
+4. Open http://127.0.0.1:5003 in a browser.
 
 ## Features
 - The quiz randomly selects questions and shuffles the answers.
@@ -18,6 +18,7 @@ Japan Travel Challenge is a quiz website built with Python and Flask. Players ca
 - Scores are stored in `scores.txt`.
 - The website has a GET API for questions and a POST API for scores.
 - The website checks for invalid score data.
+- The website uses CSS to make the pages clean and easy to use.
 
 ## Individual Requirement #4: Difficulty Levels
 Players can choose Easy, Medium, or Hard. The quiz selects questions based on the chosen difficulty.
