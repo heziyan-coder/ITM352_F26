@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="game-body">
+
+    <div class="game-container">
+
+        <header class="game-header">
+            <h1>FINALS COMPLETE!</h1>
+            <p>You survived 14 days!</p>
+        </header>
+
+        <!-- Player character -->
+        <div class="campus-scene">
+            <img class="player-character"
+                 src="{{ url_for('static', filename='images/characters/' ~ game.character.avatar ~ '.png') }}"
+                 alt="Player">
+
+            <div class="player-name">
+                {{ game.character.name }}
+            </div>
+        </div>
+
+        <h2>Your Final Results</h2>
+
+        <!-- Final statistics -->
+        <div class="stats-bar">
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/gpa.png') }}" alt="GPA">
+                <span>{{ "%.2f"|format(game.gpa) }}</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/money.png') }}" alt="Money">
+                <span>${{ game.money }}</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/energy.png') }}" alt="Energy">
+                <span>{{ game.energy }}</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/happiness.png') }}" alt="Happiness">
+                <span>{{ game.happiness }}</span>
+            </div>
+
+        </div>
+
+        <!-- Ending based on player performance -->
+        <div class="dialogue-box">
+
+            {% if game.gpa >= 3.5 and game.energy >= 50 and game.happiness >= 60 and game.money >= 100 %}
+
+                <h2>The Balanced Student</h2>
+                <p>You successfully balanced school, work, health, and your social life!</p>
+
+            {% elif game.energy < 30 %}
+
+                <h2>The Burned-Out Student</h2>
+                <p>You worked hard, but forgot to take care of yourself.</p>
+
+            {% elif game.happiness < 40 %}
+
+                <h2>The Lonely Student</h2>
+                <p>Remember that happiness and friendships are important too!</p>
+
+            {% elif game.gpa >= 3.8 %}
+
+                <h2>The Academic Star</h2>
+                <p>Your hard work paid off with an excellent GPA!</p>
+
+            {% elif game.money >= 500 %}
+
+                <h2>The Money Master</h2>
+                <p>You successfully saved money during finals!</p>
+
+            {% else %}
+
+                <h2>The Finals Survivor</h2>
+                <p>You made it through finals. Every decision was a learning experience!</p>
+
+            {% endif %}
+
+        </div>
+
+        <h2>Thank You for Playing!</h2>
+
+        <p>This is a prototype of Final Week Survival.</p>
+        <p>Your feedback will help us improve the game.</p>
+
+        <!-- Restart game -->
+        <form action="{{ url_for('restart') }}" method="GET">
+            <button class="next-day" type="submit">
+                PLAY AGAIN
+            </button>
+        </form>
+
+    </div>
+
+</body>
+</html>

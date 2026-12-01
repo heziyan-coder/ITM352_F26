@@ -293,3 +293,168 @@ button:disabled {
     font-weight: bold;
     padding: 6px 18px;
 }
+
+/* Campus background */
+.campus-scene {
+    background-image: url("images/backgrounds/campus.png");
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    height: 400px;
+    position: relative;
+    image-rendering: pixelated;
+}
+
+/* Player character */
+.player-character {
+    height: 200px;
+    width: auto;
+    filter: drop-shadow(3px 4px 0px #00000025);
+}
+
+/* Player name tag */
+.player-name {
+    background: #fff1d6;
+    border: 3px solid #805b40;
+    font-weight: bold;
+    padding: 6px 18px;
+}
+
+/* Campus scene */
+.campus-scene {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: url("images/backgrounds/campus.png") center bottom / cover no-repeat;
+    border: 4px solid #967052;
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* Player position */
+.campus-scene .player-character {
+    position: absolute;
+    height: 190px;
+    width: auto;
+    bottom: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+    object-fit: contain;
+    image-rendering: pixelated;
+    filter: drop-shadow(3px 4px 0px #00000025);
+}
+
+/* Player name tag */
+.campus-scene .player-name {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff1d6;
+    color: #67452e;
+    border: 3px solid #967052;
+    border-radius: 6px;
+    padding: 5px 20px;
+    font-weight: bold;
+}
+
+/* Dialogue box */
+.dialogue-box {
+    background: #fff6e5;
+    border: 3px solid #967052;
+    border-radius: 10px;
+    padding: 16px 22px;
+    margin-top: 15px;
+    text-align: left;
+    color: #67452e;
+}
+
+.dialogue-box h3 {
+    margin: 0 0 8px;
+}
+
+.dialogue-box p {
+    margin: 0;
+}
+
+/* Pixel activity buttons */
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.activity-grid button {
+    background: transparent;
+    border: none;
+    padding: 5px;
+    box-shadow: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.activity-grid button img {
+    width: 100%;
+    height: 130px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.activity-grid button:hover {
+    background: transparent;
+    transform: translateY(-5px);
+}
+
+.activity-grid button:active {
+    transform: scale(0.95);
+}
+
+/* Pixel status bar */
+.stats-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.stats-bar .stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #fff3da;
+    border: 2px solid #c5a57b;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+.stat-item img {
+    width: 100%;
+    height: 80px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.stat-item span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #67452e;
+    margin-top: 5px;
+}
+
+/* Activity descriptions */
+.activity-grid button small {
+    display: block;
+    font-size: 12px;
+    color: #67452e;
+    font-weight: bold;
+    margin: 4px 0;
+}
+
+/* Disabled activity buttons */
+.activity-grid button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+}

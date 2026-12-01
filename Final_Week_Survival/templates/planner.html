@@ -11,19 +11,40 @@
 
     <div class="game-container">
 
+        <!-- Game header -->
         <header class="game-header">
             <h1>FINAL WEEK SURVIVAL</h1>
-            <p>Day 1 / 14</p>
+            <p>Day {{ game.day }} / 14</p>
         </header>
 
+        <!-- Player statistics -->
         <div class="stats-bar">
-            <div>GPA: 3.00</div>
-            <div>Money: $200</div>
-            <div>Energy: 100</div>
-            <div>Happiness: 80</div>
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/gpa.png') }}" alt="GPA">
+                <span>{{ "%.2f"|format(game.gpa) }}</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/money.png') }}" alt="Money">
+                <span>${{ game.money }}</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/energy.png') }}" alt="Energy">
+                <span>{{ game.energy }}</span>
+            </div>
+
+            <div class="stat-item">
+                <img src="{{ url_for('static', filename='icons/happiness.png') }}" alt="Happiness">
+                <span>{{ game.happiness }}</span>
+            </div>
+
         </div>
 
+        <!-- Campus scene -->
         <div class="campus-scene">
+
             <img class="player-character"
                  src="{{ url_for('static', filename='images/characters/' ~ character.avatar ~ '.png') }}"
                  alt="Player">
@@ -31,24 +52,73 @@
             <div class="player-name">
                 {{ player_name }}
             </div>
+
         </div>
 
+        <!-- Game dialogue -->
         <div class="dialogue-box">
-            <h3>Good morning, {{ player_name }}!</h3>
-            <p>Finals are coming. How will you spend your day?</p>
+            <h3>Hello, {{ player_name }}!</h3>
+            <p>{{ message }}</p>
         </div>
 
+        <!-- Remaining daily hours -->
         <h2>Daily Activities</h2>
-        <p>You have 8 hours available today.</p>
 
-        <div class="activity-grid">
-            <button type="button">Study</button>
-            <button type="button">Work</button>
-            <button type="button">Rest</button>
-            <button type="button">Socialize</button>
-        </div>
+        <p>
+            You have <strong>{{ game.hours }}</strong>
+            hours remaining today.
+        </p>
 
-        <button class="next-day" type="button">NEXT DAY</button>
+        <p>Each activity takes 2 hours.</p>
+
+        <!-- Activity buttons -->
+        <form action="{{ url_for('activity') }}" method="POST">
+
+            <div class="activity-grid">
+
+                <button type="submit" name="activity" value="study"
+                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
+                    <img src="{{ url_for('static', filename='icons/study.png') }}" alt="Study">
+                    <small>GPA +0.10</small>
+                    <small>Energy -15</small>
+                </button>
+
+                <button type="submit" name="activity" value="work"
+                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
+                    <img src="{{ url_for('static', filename='icons/work.png') }}" alt="Work">
+                    <small>Money +$40</small>
+                    <small>Energy -15</small>
+                </button>
+
+                <button type="submit" name="activity" value="rest"
+                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
+                    <img src="{{ url_for('static', filename='icons/rest.png') }}" alt="Rest">
+                    <small>Energy +25</small>
+                </button>
+
+                <button type="submit" name="activity" value="socialize"
+                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
+                    <img src="{{ url_for('static', filename='icons/socialize.png') }}" alt="Socialize">
+                    <small>Happiness +20</small>
+                    <small>Money -$15</small>
+                </button>
+
+            </div>
+
+        </form>
+
+        <!-- Next day button -->
+        <form action="{{ url_for('advance_day') }}" method="POST">
+
+            <button class="next-day" type="submit">
+                {% if game.day == 14 %}
+                    FINISH GAME
+                {% else %}
+                    NEXT DAY
+                {% endif %}
+            </button>
+
+        </form>
 
     </div>
 
