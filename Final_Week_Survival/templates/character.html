@@ -12,6 +12,7 @@
 
         <h1>CREATE YOUR CHARACTER</h1>
         <p>Welcome, {{ player_name }}!</p>
+        <p>Choose your character wisely. Everyone has different abilities!</p>
 
         <form action="/create_character" method="POST">
 
@@ -21,10 +22,79 @@
             <input type="hidden" name="hair_color" value="brown">
             <input type="hidden" name="outfit" value="cream">
 
+            <!-- Character preview -->
             <div class="character-preview">
                 <img id="preview" src="/static/images/characters/female1.png">
             </div>
 
+            <!-- Character information -->
+            <div class="character-info">
+
+                <h2 id="character-type">The Scholar</h2>
+                <p id="character-description"></p>
+
+                <h3>STARTING STATS</h3>
+
+                <div class="profile-stat">
+                    <div class="profile-stat-label">
+                        <span>GPA</span>
+                        <span id="gpa-value"></span>
+                    </div>
+                    <div class="stat-track">
+                        <div id="gpa-bar" class="profile-bar gpa-bar"></div>
+                    </div>
+                </div>
+
+                <div class="profile-stat">
+                    <div class="profile-stat-label">
+                        <span>Money</span>
+                        <span id="money-value"></span>
+                    </div>
+                    <div class="stat-track">
+                        <div id="money-bar" class="profile-bar money-bar"></div>
+                    </div>
+                </div>
+
+                <div class="profile-stat">
+                    <div class="profile-stat-label">
+                        <span>Energy</span>
+                        <span id="energy-value"></span>
+                    </div>
+                    <div class="stat-track">
+                        <div id="energy-bar" class="profile-bar energy-bar"></div>
+                    </div>
+                </div>
+
+                <div class="profile-stat">
+                    <div class="profile-stat-label">
+                        <span>Happiness</span>
+                        <span id="happiness-value"></span>
+                    </div>
+                    <div class="stat-track">
+                        <div id="happiness-bar" class="profile-bar happiness-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Special ability -->
+                <div class="ability-box">
+                    <h3>SPECIAL ABILITY</h3>
+                    <p id="character-ability"></p>
+                </div>
+
+                <!-- Strengths and weaknesses -->
+                <div class="character-strength">
+                    <strong>Strengths</strong>
+                    <p id="character-strength"></p>
+                </div>
+
+                <div class="character-weakness">
+                    <strong>Weaknesses</strong>
+                    <p id="character-weakness"></p>
+                </div>
+
+            </div>
+
+            <!-- Female characters -->
             <h3>Female Characters</h3>
 
             <div class="character-options">
@@ -35,6 +105,7 @@
                 {% endfor %}
             </div>
 
+            <!-- Male characters -->
             <h3>Male Characters</h3>
 
             <div class="character-options">
@@ -54,7 +125,132 @@
     </div>
 
     <script>
+
+        // Character profiles
+        const characters = {
+
+            female1: {
+                type: "The Scholar",
+                description: "A dedicated student who loves learning.",
+                gpa: 3.50,
+                money: 150,
+                energy: 80,
+                happiness: 65,
+                ability: "Earn +0.12 GPA every time you study instead of +0.08.",
+                strength: "High starting GPA and better study results.",
+                weakness: "Lower starting money and happiness."
+            },
+
+            female2: {
+                type: "The Social Butterfly",
+                description: "A friendly student who enjoys spending time with friends.",
+                gpa: 2.80,
+                money: 180,
+                energy: 90,
+                happiness: 100,
+                ability: "Gain +35 happiness when socializing instead of +25.",
+                strength: "High starting happiness and better social benefits.",
+                weakness: "Lower starting GPA."
+            },
+
+            female3: {
+                type: "The Hard Worker",
+                description: "An independent student who works hard to earn money.",
+                gpa: 3.00,
+                money: 300,
+                energy: 75,
+                happiness: 65,
+                ability: "Earn $55 every time you work instead of $40.",
+                strength: "More starting money and higher income.",
+                weakness: "Lower starting energy and happiness."
+            },
+
+            male1: {
+                type: "The Athlete",
+                description: "An energetic student who values health and fitness.",
+                gpa: 2.70,
+                money: 150,
+                energy: 100,
+                happiness: 85,
+                ability: "Recover +45 energy when resting instead of +30.",
+                strength: "High starting energy and faster recovery.",
+                weakness: "Lower starting GPA and money."
+            },
+
+            male2: {
+                type: "The Lucky Student",
+                description: "A student who always seems to find a little luck.",
+                gpa: 3.00,
+                money: 200,
+                energy: 80,
+                happiness: 80,
+                ability: "Reduce negative random event effects by 30%.",
+                strength: "Less damage from unexpected events.",
+                weakness: "No extra benefits from regular activities."
+            },
+
+            male3: {
+                type: "The All-Rounder",
+                description: "A practical student who balances everyday life.",
+                gpa: 3.10,
+                money: 200,
+                energy: 90,
+                happiness: 80,
+                ability: "Pay only $20 in daily living expenses instead of $30.",
+                strength: "Balanced starting stats and lower daily expenses.",
+                weakness: "No extra benefits from studying, working, resting, or socializing."
+            }
+
+        };
+
+        // Update character information
+        function updateCharacterInfo(avatar) {
+
+            const character = characters[avatar];
+
+            document.getElementById("character-type").textContent =
+                character.type;
+
+            document.getElementById("character-description").textContent =
+                character.description;
+
+            document.getElementById("gpa-value").textContent =
+                character.gpa.toFixed(2);
+
+            document.getElementById("money-value").textContent =
+                "$" + character.money;
+
+            document.getElementById("energy-value").textContent =
+                character.energy + "/100";
+
+            document.getElementById("happiness-value").textContent =
+                character.happiness + "/100";
+
+            document.getElementById("gpa-bar").style.width =
+                (character.gpa / 4 * 100) + "%";
+
+            document.getElementById("money-bar").style.width =
+                Math.min(character.money / 300 * 100, 100) + "%";
+
+            document.getElementById("energy-bar").style.width =
+                character.energy + "%";
+
+            document.getElementById("happiness-bar").style.width =
+                character.happiness + "%";
+
+            document.getElementById("character-ability").textContent =
+                character.ability;
+
+            document.getElementById("character-strength").textContent =
+                character.strength;
+
+            document.getElementById("character-weakness").textContent =
+                character.weakness;
+        }
+
+        // Select a character
         function selectCharacter(avatar, gender, element) {
+
             document.getElementById("preview").src =
                 "/static/images/characters/" + avatar + ".png";
 
@@ -66,9 +262,15 @@
             });
 
             element.classList.add("selected");
+
+            updateCharacterInfo(avatar);
         }
 
+        // Default character
         document.querySelector(".avatar-option").classList.add("selected");
+
+        updateCharacterInfo("female1");
+
     </script>
 
 </body>

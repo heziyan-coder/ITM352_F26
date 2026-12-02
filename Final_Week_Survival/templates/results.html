@@ -18,6 +18,7 @@
 
         <!-- Player character -->
         <div class="campus-scene">
+
             <img class="player-character"
                  src="{{ url_for('static', filename='images/characters/' ~ game.character.avatar ~ '.png') }}"
                  alt="Player">
@@ -25,6 +26,13 @@
             <div class="player-name">
                 {{ game.character.name }}
             </div>
+
+        </div>
+
+        <!-- Character information -->
+        <div class="player-ability">
+            <strong>{{ game.character_type }}</strong>
+            <p>Special Ability: {{ game.ability }}</p>
         </div>
 
         <h2>Your Final Results</h2>
@@ -32,75 +40,279 @@
         <!-- Final statistics -->
         <div class="stats-bar">
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.gpa < 2.5 %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/gpa.png') }}" alt="GPA">
                 <span>{{ "%.2f"|format(game.gpa) }}</span>
+                <small>GPA</small>
             </div>
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.money < 30 %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/money.png') }}" alt="Money">
                 <span>${{ game.money }}</span>
+                <small>Money</small>
             </div>
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.energy < 25 %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/energy.png') }}" alt="Energy">
                 <span>{{ game.energy }}</span>
+                <small>Energy</small>
             </div>
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.happiness < 30 %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/happiness.png') }}" alt="Happiness">
                 <span>{{ game.happiness }}</span>
+                <small>Happiness</small>
             </div>
 
         </div>
 
+        <!-- Starting statistics -->
+        {% set profiles = {
+            "female1": {"gpa": 3.50, "money": 150, "energy": 80, "happiness": 65},
+            "female2": {"gpa": 2.80, "money": 180, "energy": 90, "happiness": 100},
+            "female3": {"gpa": 3.00, "money": 300, "energy": 75, "happiness": 65},
+            "male1": {"gpa": 2.70, "money": 150, "energy": 100, "happiness": 85},
+            "male2": {"gpa": 3.00, "money": 200, "energy": 80, "happiness": 80},
+            "male3": {"gpa": 3.10, "money": 200, "energy": 90, "happiness": 80}
+        } %}
+
+        {% set starting = profiles[game.character.avatar] %}
+
+        <!-- Statistics comparison -->
+        <div class="results-comparison">
+
+            <h2>Your 14-Day Journey</h2>
+
+            <table class="results-table">
+
+                <thead>
+                    <tr>
+                        <th>Stats</th>
+                        <th>Start</th>
+                        <th>Final</th>
+                        <th>Change</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for stat in ["gpa", "money", "energy", "happiness"] %}
+
+                    {% set change = (game[stat] - starting[stat])|round(2) %}
+
+                    <tr>
+
+                        <td>
+                            {% if stat == "gpa" %}
+                                GPA
+                            {% else %}
+                                {{ stat|capitalize }}
+                            {% endif %}
+                        </td>
+
+                        <td>
+                            {% if stat == "gpa" %}
+                                {{ "%.2f"|format(starting[stat]) }}
+                            {% elif stat == "money" %}
+                                ${{ starting[stat] }}
+                            {% else %}
+                                {{ starting[stat] }}
+                            {% endif %}
+                        </td>
+
+                        <td>
+                            {% if stat == "gpa" %}
+                                {{ "%.2f"|format(game[stat]) }}
+                            {% elif stat == "money" %}
+                                ${{ game[stat] }}
+                            {% else %}
+                                {{ game[stat] }}
+                            {% endif %}
+                        </td>
+
+                        <td class="{% if change > 0 %}positive-effect{% elif change < 0 %}negative-effect{% endif %}">
+
+                            {% if change > 0 %}+{% elif change < 0 %}-{% endif %}
+
+                            {% if stat == "gpa" %}
+                                {{ "%.2f"|format(change|abs) }}
+                            {% elif stat == "money" %}
+                                ${{ change|abs|int }}
+                            {% else %}
+                                {{ change|abs|int }}
+                            {% endif %}
+
+                        </td>
+
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Final day random events -->
+        {% if game.events %}
+
+        <div class="final-events">
+
+            <h2>Final Day Events</h2>
+
+            {% for event in game.events %}
+
+            <div class="event-card">
+
+                <h3>{{ event.name }}</h3>
+
+                <p>{{ event.message }}</p>
+
+                {% for stat, change in event.changes.items() %}
+
+                <div class="event-effect-row">
+
+                    <span>
+                        {% if stat == "gpa" %}
+                            GPA
+                        {% else %}
+                            {{ stat|capitalize }}
+                        {% endif %}
+                    </span>
+
+                    <strong class="{% if change > 0 %}positive-effect{% elif change < 0 %}negative-effect{% endif %}">
+
+                        {% if change > 0 %}+{% elif change < 0 %}-{% endif %}
+
+                        {% if stat == "gpa" %}
+                            {{ "%.2f"|format(change|abs) }}
+                        {% elif stat == "money" %}
+                            ${{ change|abs|int }}
+                        {% else %}
+                            {{ change|abs|int }}
+                        {% endif %}
+
+                    </strong>
+
+                </div>
+
+                {% endfor %}
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+        {% endif %}
+
         <!-- Ending based on player performance -->
-        <div class="dialogue-box">
+        <div class="ending-box">
 
-            {% if game.gpa >= 3.5 and game.energy >= 50 and game.happiness >= 60 and game.money >= 100 %}
+            <p class="ending-label">YOUR ENDING</p>
 
-                <h2>The Balanced Student</h2>
+            {% if game.gpa >= 3.8 and game.energy >= 70 and game.happiness >= 80 and game.money >= 200 %}
+
+                <h2>THE PERFECT STUDENT</h2>
+                <p>You mastered every part of college life. An incredible achievement!</p>
+
+            {% elif game.gpa >= 3.5 and game.energy >= 50 and game.happiness >= 60 and game.money >= 100 %}
+
+                <h2>THE BALANCED STUDENT</h2>
                 <p>You successfully balanced school, work, health, and your social life!</p>
 
-            {% elif game.energy < 30 %}
+            {% elif game.gpa < 2.0 %}
 
-                <h2>The Burned-Out Student</h2>
-                <p>You worked hard, but forgot to take care of yourself.</p>
+                <h2>THE ACADEMIC CRISIS</h2>
+                <p>Your grades suffered during finals. Try spending more time studying next time.</p>
 
-            {% elif game.happiness < 40 %}
+            {% elif game.energy < 25 %}
 
-                <h2>The Lonely Student</h2>
-                <p>Remember that happiness and friendships are important too!</p>
+                <h2>THE BURNED-OUT STUDENT</h2>
+                <p>You pushed yourself too hard. Remember that rest is important.</p>
+
+            {% elif game.money < 30 %}
+
+                <h2>THE BROKE STUDENT</h2>
+                <p>You survived finals, but struggled to afford your daily expenses.</p>
+
+            {% elif game.happiness < 30 %}
+
+                <h2>THE STRESSED STUDENT</h2>
+                <p>Finals took a toll on your happiness. Make more time for yourself and your friends.</p>
 
             {% elif game.gpa >= 3.8 %}
 
-                <h2>The Academic Star</h2>
-                <p>Your hard work paid off with an excellent GPA!</p>
+                <h2>THE ACADEMIC STAR</h2>
+                <p>Your dedication to studying paid off with an excellent GPA!</p>
 
             {% elif game.money >= 500 %}
 
-                <h2>The Money Master</h2>
-                <p>You successfully saved money during finals!</p>
+                <h2>THE MONEY MASTER</h2>
+                <p>You successfully earned and saved money during finals!</p>
+
+            {% elif game.happiness >= 85 %}
+
+                <h2>THE HAPPY STUDENT</h2>
+                <p>You managed to stay positive throughout a stressful finals season!</p>
+
+            {% elif game.energy >= 90 %}
+
+                <h2>THE HEALTHY STUDENT</h2>
+                <p>You took excellent care of your physical well-being during finals.</p>
 
             {% else %}
 
-                <h2>The Finals Survivor</h2>
+                <h2>THE FINALS SURVIVOR</h2>
                 <p>You made it through finals. Every decision was a learning experience!</p>
 
             {% endif %}
 
         </div>
 
+        <!-- Personalized feedback -->
+        <div class="results-feedback">
+
+            <h2>What Could You Improve?</h2>
+
+            {% if game.gpa < 3.5 %}
+                <p>Study more consistently to improve your GPA.</p>
+            {% endif %}
+
+            {% if game.money < 100 %}
+                <p>Work more often and manage your spending.</p>
+            {% endif %}
+
+            {% if game.energy < 50 %}
+                <p>Schedule more rest to avoid exhaustion.</p>
+            {% endif %}
+
+            {% if game.happiness < 60 %}
+                <p>Spend more time relaxing and socializing.</p>
+            {% endif %}
+
+            {% if game.gpa >= 3.5 and game.money >= 100 and game.energy >= 50 and game.happiness >= 60 %}
+                <p>Great job! You maintained a healthy balance throughout finals.</p>
+            {% endif %}
+
+        </div>
+
+        <!-- Thank you message -->
         <h2>Thank You for Playing!</h2>
 
         <p>This is a prototype of Final Week Survival.</p>
         <p>Your feedback will help us improve the game.</p>
 
+        <p>Try another character and discover a different ending!</p>
+
         <!-- Restart game -->
         <form action="{{ url_for('restart') }}" method="GET">
+
             <button class="next-day" type="submit">
                 PLAY AGAIN
             </button>
+
         </form>
 
     </div>

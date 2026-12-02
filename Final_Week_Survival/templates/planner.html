@@ -17,27 +17,38 @@
             <p>Day {{ game.day }} / 14</p>
         </header>
 
+        <!-- Day progress -->
+        <div class="day-progress">
+            <div class="day-progress-fill"
+                 data-progress="{{ game.day / 14 * 100 }}">
+            </div>
+        </div>
+
         <!-- Player statistics -->
         <div class="stats-bar">
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.gpa < 2.5 %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/gpa.png') }}" alt="GPA">
                 <span>{{ "%.2f"|format(game.gpa) }}</span>
+                <small>GPA</small>
             </div>
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.money < game.daily_expense %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/money.png') }}" alt="Money">
                 <span>${{ game.money }}</span>
+                <small>Money</small>
             </div>
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.energy < 25 %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/energy.png') }}" alt="Energy">
                 <span>{{ game.energy }}</span>
+                <small>Energy</small>
             </div>
 
-            <div class="stat-item">
+            <div class="stat-item {% if game.happiness < 30 %}low-stat{% endif %}">
                 <img src="{{ url_for('static', filename='icons/happiness.png') }}" alt="Happiness">
                 <span>{{ game.happiness }}</span>
+                <small>Happiness</small>
             </div>
 
         </div>
@@ -55,53 +66,133 @@
 
         </div>
 
+        <!-- Character ability -->
+        <div class="player-ability">
+            <strong>{{ game.character_type }}</strong>
+            <p>Special Ability: {{ game.ability }}</p>
+        </div>
+
         <!-- Game dialogue -->
         <div class="dialogue-box">
             <h3>Hello, {{ player_name }}!</h3>
             <p>{{ message }}</p>
         </div>
 
-        <!-- Remaining daily hours -->
+        <!-- Low statistics warnings -->
+        {% if game.energy < 25
+           or game.happiness < 30
+           or game.money < game.daily_expense
+           or game.gpa < 2.5 %}
+
+        <div class="warning-box">
+
+            <strong>WARNING!</strong>
+
+            {% if game.energy < 25 %}
+                <p>Your energy is dangerously low. Get some rest!</p>
+            {% endif %}
+
+            {% if game.happiness < 30 %}
+                <p>You are under too much stress!</p>
+            {% endif %}
+
+            {% if game.money < game.daily_expense %}
+                <p>You cannot afford your daily expenses!</p>
+            {% endif %}
+
+            {% if game.gpa < 2.5 %}
+                <p>Your GPA is low. Spend more time studying!</p>
+            {% endif %}
+
+        </div>
+
+        {% endif %}
+
+        <!-- Daily activity information -->
         <h2>Daily Activities</h2>
 
-        <p>
-            You have <strong>{{ game.hours }}</strong>
-            hours remaining today.
-        </p>
+        <div class="daily-progress">
+
+            <p>
+                Remaining Hours:
+                <strong>{{ game.hours }} / 8</strong>
+            </p>
+
+            <div class="hours-track">
+                <div class="hours-fill"
+                     data-progress="{{ game.hours / 8 * 100 }}">
+                </div>
+            </div>
+
+            <p>
+                Study Time Today:
+                <strong>{{ game.study_hours }} hours</strong>
+            </p>
+
+            {% if game.study_hours == 0 %}
+                <p class="study-warning">
+                    Remember to study today!
+                </p>
+            {% else %}
+                <p class="study-success">
+                    Daily study requirement completed!
+                </p>
+            {% endif %}
+
+        </div>
 
         <p>Each activity takes 2 hours.</p>
 
-        <!-- Activity buttons -->
+        <!-- Dynamic activity buttons -->
         <form action="{{ url_for('activity') }}" method="POST">
 
             <div class="activity-grid">
 
-                <button type="submit" name="activity" value="study"
-                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
-                    <img src="{{ url_for('static', filename='icons/study.png') }}" alt="Study">
-                    <small>GPA +0.10</small>
-                    <small>Energy -15</small>
+                {% for activity, changes in game.activities.items() %}
+
+                <button type="submit"
+                        name="activity"
+                        value="{{ activity }}"
+
+                        {% if game.hours < 2
+                           or game.finished
+                           or game.energy + changes.get('energy', 0) < 0
+                           or game.money + changes.get('money', 0) < 0 %}
+                           disabled
+                        {% endif %}>
+
+                    <img src="{{ url_for('static', filename='icons/' ~ activity ~ '.png') }}"
+                         alt="{{ activity|capitalize }}">
+
+                    <strong>{{ activity|capitalize }}</strong>
+
+                    {% for stat, change in changes.items() %}
+
+                        <small class="{% if change > 0 %}positive-effect{% else %}negative-effect{% endif %}">
+
+                            {% if stat == "gpa" %}
+                                GPA
+                            {% else %}
+                                {{ stat|capitalize }}
+                            {% endif %}
+
+                            {% if change > 0 %}+{% else %}-{% endif %}
+
+                            {% if stat == "money" %}
+                                ${{ change|abs }}
+                            {% elif stat == "gpa" %}
+                                {{ "%.2f"|format(change|abs) }}
+                            {% else %}
+                                {{ change|abs }}
+                            {% endif %}
+
+                        </small>
+
+                    {% endfor %}
+
                 </button>
 
-                <button type="submit" name="activity" value="work"
-                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
-                    <img src="{{ url_for('static', filename='icons/work.png') }}" alt="Work">
-                    <small>Money +$40</small>
-                    <small>Energy -15</small>
-                </button>
-
-                <button type="submit" name="activity" value="rest"
-                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
-                    <img src="{{ url_for('static', filename='icons/rest.png') }}" alt="Rest">
-                    <small>Energy +25</small>
-                </button>
-
-                <button type="submit" name="activity" value="socialize"
-                        {% if game.hours < 2 or game.finished %}disabled{% endif %}>
-                    <img src="{{ url_for('static', filename='icons/socialize.png') }}" alt="Socialize">
-                    <small>Happiness +20</small>
-                    <small>Money -$15</small>
-                </button>
+                {% endfor %}
 
             </div>
 
@@ -111,16 +202,154 @@
         <form action="{{ url_for('advance_day') }}" method="POST">
 
             <button class="next-day" type="submit">
+
                 {% if game.day == 14 %}
                     FINISH GAME
                 {% else %}
                     NEXT DAY
                 {% endif %}
+
             </button>
 
         </form>
 
+        <!-- Daily survival rules -->
+        <details class="daily-rules">
+
+            <summary>Daily Survival Rules</summary>
+
+            <p>Living expenses: ${{ game.daily_expense }} per day.</p>
+
+            <p>Academic pressure: GPA -0.05 per day.</p>
+
+            <p>No studying: Additional GPA -0.15.</p>
+
+            <p>Daily stress: Happiness -10.</p>
+
+            <p>Overnight recovery: Energy +10.</p>
+
+            <p>Energy below 25: GPA -0.10.</p>
+
+            <p>Happiness below 30 after daily deductions: GPA -0.05.</p>
+
+            <p>Unable to afford living expenses: Happiness -15.</p>
+
+            <p>40% chance of a general random event each day.</p>
+
+            <p>Low stats may trigger additional negative events.</p>
+
+            <p>High GPA may trigger academic rewards.</p>
+
+        </details>
+
     </div>
+
+    <!-- Random event popup -->
+    {% if game.events %}
+
+    <div class="event-overlay" id="event-popup" hidden>
+
+        <div class="event-window">
+
+            <h2>RANDOM EVENT!</h2>
+
+            <p>Day {{ game.day - 1 }} Recap</p>
+
+            {% for event in game.events %}
+
+            <div class="event-card">
+
+                <h3>{{ event.name }}</h3>
+
+                <p>{{ event.message }}</p>
+
+                <div class="event-effects">
+
+                    {% for stat, change in event.changes.items() %}
+
+                    <div class="event-effect-row">
+
+                        <span>
+                            {% if stat == "gpa" %}
+                                GPA
+                            {% else %}
+                                {{ stat|capitalize }}
+                            {% endif %}
+                        </span>
+
+                        <strong class="{% if change > 0 %}positive-effect{% elif change < 0 %}negative-effect{% endif %}">
+
+                            {% if change > 0 %}+{% elif change < 0 %}-{% endif %}
+
+                            {% if stat == "money" %}
+                                ${{ change|abs|int }}
+                            {% elif stat == "gpa" %}
+                                {{ "%.2f"|format(change|abs) }}
+                            {% else %}
+                                {{ change|abs|int }}
+                            {% endif %}
+
+                        </strong>
+
+                    </div>
+
+                    {% endfor %}
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+            <button type="button"
+                    class="event-continue"
+                    onclick="closeEvent()">
+                CONTINUE
+            </button>
+
+        </div>
+
+    </div>
+
+    {% endif %}
+
+    <script>
+
+        // Update progress bars
+        document.querySelectorAll("[data-progress]").forEach(bar => {
+            bar.style.width = bar.dataset.progress + "%";
+        });
+
+        // Get the current game day
+        const currentDay = Number("{{ game.day }}");
+
+        // Reset popup history when a new game starts
+        if (currentDay === 1) {
+            sessionStorage.removeItem("lastSeenEvent");
+        }
+
+        // Show each daily event only once
+        const eventPopup = document.getElementById("event-popup");
+        const eventKey = "day-" + currentDay;
+
+        if (eventPopup) {
+
+            if (sessionStorage.getItem("lastSeenEvent") !== eventKey) {
+                eventPopup.hidden = false;
+            }
+
+        }
+
+        // Close the random event popup
+        function closeEvent() {
+
+            sessionStorage.setItem("lastSeenEvent", eventKey);
+
+            document.getElementById("event-popup").hidden = true;
+
+        }
+
+    </script>
 
 </body>
 </html>
