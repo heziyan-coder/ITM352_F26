@@ -1,0 +1,2388 @@
+{
+    "schema_version": 1,
+    "game": {
+        "schema_version": 2,
+        "game_id": "e89613a1ad4944558370deeafea02367",
+        "revision": 70,
+        "daily_records": [
+            {
+                "day": 1,
+                "gpa": 3.11,
+                "money": 170,
+                "energy": 60,
+                "happiness": 60,
+                "study_hours": 4,
+                "events": [],
+                "unpaid_wages": 40,
+                "wages_paid": 0,
+                "accounting": 30,
+                "itm": 0,
+                "statistics": 0
+            },
+            {
+                "day": 2,
+                "gpa": 3.22,
+                "money": 120,
+                "energy": 55,
+                "happiness": 70,
+                "study_hours": 4,
+                "events": [],
+                "unpaid_wages": 40,
+                "wages_paid": 0,
+                "accounting": 60,
+                "itm": 0,
+                "statistics": 0
+            },
+            {
+                "day": 3,
+                "gpa": 3.02,
+                "money": 14,
+                "energy": 50,
+                "happiness": 80,
+                "study_hours": 0,
+                "events": [
+                    {
+                        "name": "Unexpected Bill",
+                        "message": "An unexpected bill arrived.",
+                        "changes": {
+                            "money": -56
+                        }
+                    }
+                ],
+                "unpaid_wages": 120,
+                "wages_paid": 0,
+                "accounting": 60,
+                "itm": 0,
+                "statistics": 0
+            },
+            {
+                "day": 4,
+                "gpa": 3.26,
+                "money": 104,
+                "energy": 30,
+                "happiness": 60,
+                "study_hours": 6,
+                "events": [
+                    {
+                        "name": "Extra Credit",
+                        "message": "Your professor awarded extra credit!",
+                        "changes": {
+                            "gpa": 0.15
+                        }
+                    }
+                ],
+                "unpaid_wages": 0,
+                "wages_paid": 120,
+                "accounting": 100,
+                "itm": 0,
+                "statistics": 0
+            },
+            {
+                "day": 5,
+                "gpa": 3.06,
+                "money": 74,
+                "energy": 60,
+                "happiness": 50,
+                "study_hours": 0,
+                "events": [],
+                "unpaid_wages": 80,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 0,
+                "statistics": 0
+            },
+            {
+                "day": 6,
+                "gpa": 3.22,
+                "money": 44,
+                "energy": 26,
+                "happiness": 23,
+                "study_hours": 4,
+                "events": [
+                    {
+                        "name": "Assignment Deadline",
+                        "message": "An assignment is due sooner than expected.",
+                        "changes": {
+                            "energy": -14,
+                            "happiness": -7
+                        }
+                    }
+                ],
+                "unpaid_wages": 120,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 30,
+                "statistics": 0
+            },
+            {
+                "day": 7,
+                "gpa": 3.25,
+                "money": 94,
+                "energy": 36,
+                "happiness": 63,
+                "study_hours": 2,
+                "events": [],
+                "unpaid_wages": 0,
+                "wages_paid": 120,
+                "accounting": 100,
+                "itm": 45,
+                "statistics": 0
+            },
+            {
+                "day": 8,
+                "gpa": 3.36,
+                "money": 8,
+                "energy": 66,
+                "happiness": 53,
+                "study_hours": 4,
+                "events": [
+                    {
+                        "name": "Unexpected Bill",
+                        "message": "An unexpected bill arrived.",
+                        "changes": {
+                            "money": -56
+                        }
+                    }
+                ],
+                "unpaid_wages": 0,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 75,
+                "statistics": 0
+            },
+            {
+                "day": 9,
+                "gpa": 3.16,
+                "money": 0,
+                "energy": 46,
+                "happiness": 18,
+                "study_hours": 0,
+                "events": [],
+                "unpaid_wages": 120,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 75,
+                "statistics": 0
+            },
+            {
+                "day": 10,
+                "gpa": 3.14,
+                "money": 0,
+                "energy": 76,
+                "happiness": 0,
+                "study_hours": 2,
+                "events": [],
+                "unpaid_wages": 160,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 75,
+                "statistics": 15
+            },
+            {
+                "day": 11,
+                "gpa": 3.2,
+                "money": 149,
+                "energy": 56,
+                "happiness": 20,
+                "study_hours": 4,
+                "events": [
+                    {
+                        "name": "Friend's Birthday",
+                        "message": "You celebrated your friend's birthday.",
+                        "changes": {
+                            "money": -21,
+                            "happiness": 20
+                        }
+                    }
+                ],
+                "unpaid_wages": 0,
+                "wages_paid": 200,
+                "accounting": 100,
+                "itm": 75,
+                "statistics": 45
+            },
+            {
+                "day": 12,
+                "gpa": 3.36,
+                "money": 99,
+                "energy": 51,
+                "happiness": 30,
+                "study_hours": 4,
+                "events": [],
+                "unpaid_wages": 0,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 75,
+                "statistics": 75
+            },
+            {
+                "day": 13,
+                "gpa": 3.4,
+                "money": 69,
+                "energy": 17,
+                "happiness": 3,
+                "study_hours": 6,
+                "events": [
+                    {
+                        "name": "Exhaustion",
+                        "message": "Lack of rest made you sick.",
+                        "changes": {
+                            "energy": -14,
+                            "happiness": -7
+                        }
+                    }
+                ],
+                "unpaid_wages": 0,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 90,
+                "statistics": 100
+            },
+            {
+                "day": 14,
+                "gpa": 3.51,
+                "money": 0,
+                "energy": 27,
+                "happiness": 48,
+                "study_hours": 2,
+                "events": [
+                    {
+                        "name": "Friend's Birthday",
+                        "message": "You celebrated your friend's birthday.",
+                        "changes": {
+                            "money": 0,
+                            "happiness": 20
+                        }
+                    },
+                    {
+                        "name": "Severe Stress",
+                        "message": "Stress affected your GPA.",
+                        "changes": {
+                            "gpa": -0.07
+                        }
+                    }
+                ],
+                "unpaid_wages": 0,
+                "wages_paid": 0,
+                "accounting": 100,
+                "itm": 100,
+                "statistics": 100
+            }
+        ],
+        "unpaid_wages": 0,
+        "paid_days": [
+            4,
+            7,
+            11,
+            14
+        ],
+        "study_gain": 15,
+        "courses": {
+            "accounting": {
+                "name": "Accounting",
+                "code": "ACC",
+                "color": "sage",
+                "assignment": "Financial statements",
+                "due_day": 6,
+                "target": 45,
+                "exam_day": 14,
+                "exam_target": 75,
+                "progress": 100,
+                "assignment_status": "completed",
+                "exam_status": "ready"
+            },
+            "itm": {
+                "name": "ITM",
+                "code": "ITM",
+                "color": "rose",
+                "assignment": "Application prototype",
+                "due_day": 9,
+                "target": 60,
+                "exam_day": 14,
+                "exam_target": 75,
+                "progress": 100,
+                "assignment_status": "completed",
+                "exam_status": "ready"
+            },
+            "statistics": {
+                "name": "Statistics",
+                "code": "STAT",
+                "color": "gold",
+                "assignment": "Regression report",
+                "due_day": 12,
+                "target": 75,
+                "exam_day": 14,
+                "exam_target": 75,
+                "progress": 100,
+                "assignment_status": "completed",
+                "exam_status": "ready"
+            }
+        },
+        "last_summary": [
+            "You are exhausted! GPA -0.10.",
+            "You cannot afford your living expenses!",
+            "Daily expenses: $30.",
+            "Stress affected your GPA.",
+            "Accounting final prepared. GPA +0.10.",
+            "ITM final prepared. GPA +0.10.",
+            "Statistics final prepared. GPA +0.10."
+        ],
+        "starting_stats": {
+            "gpa": 3.0,
+            "money": 200,
+            "energy": 80,
+            "happiness": 80
+        },
+        "negative_event_multiplier": 0.7,
+        "character": {
+            "name": "junjie",
+            "avatar": "male2"
+        },
+        "character_type": "The Lucky Student",
+        "ability": "Reduce negative random event effects by 30%.",
+        "day": 14,
+        "hours": 0,
+        "gpa": 3.51,
+        "money": 0,
+        "energy": 27,
+        "happiness": 48,
+        "study_hours": 2,
+        "daily_expense": 30,
+        "activities": {
+            "study": {
+                "gpa": 0.08,
+                "energy": -20,
+                "happiness": -5
+            },
+            "work": {
+                "unpaid_wages": 40,
+                "energy": -20,
+                "happiness": -5
+            },
+            "rest": {
+                "energy": 30,
+                "happiness": 5
+            },
+            "socialize": {
+                "happiness": 25,
+                "money": -20,
+                "energy": -5
+            }
+        },
+        "events": [
+            {
+                "name": "Friend's Birthday",
+                "message": "You celebrated your friend's birthday.",
+                "changes": {
+                    "money": 0,
+                    "happiness": 20
+                }
+            },
+            {
+                "name": "Severe Stress",
+                "message": "Stress affected your GPA.",
+                "changes": {
+                    "gpa": -0.07
+                }
+            }
+        ],
+        "finished": true
+    },
+    "history": [
+        {
+            "game_id": "ec5a62d5fdec4a2aaa6d9e606b80a0ea",
+            "character_type": "The Social Butterfly",
+            "gpa": 1.87,
+            "money": 50,
+            "energy": 40,
+            "happiness": 0,
+            "daily_records": [
+                {
+                    "day": 1,
+                    "gpa": 3.12,
+                    "money": 150,
+                    "energy": 10,
+                    "happiness": 60,
+                    "study_hours": 8,
+                    "events": [
+                        {
+                            "name": "Extra Credit",
+                            "message": "Your professor awarded extra credit!",
+                            "changes": {
+                                "gpa": 0.15
+                            }
+                        },
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -10,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 15,
+                    "itm": 30,
+                    "statistics": 15
+                },
+                {
+                    "day": 2,
+                    "gpa": 2.82,
+                    "money": 40,
+                    "energy": 20,
+                    "happiness": 50,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Unexpected Bill",
+                            "message": "An unexpected bill arrived.",
+                            "changes": {
+                                "money": -80
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 15,
+                    "itm": 30,
+                    "statistics": 15
+                },
+                {
+                    "day": 3,
+                    "gpa": 2.85,
+                    "money": 0,
+                    "energy": 50,
+                    "happiness": 40,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Unexpected Bill",
+                            "message": "An unexpected bill arrived.",
+                            "changes": {
+                                "money": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 30,
+                    "itm": 30,
+                    "statistics": 15
+                },
+                {
+                    "day": 4,
+                    "gpa": 2.5,
+                    "money": 90,
+                    "energy": 50,
+                    "happiness": 25,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 120,
+                    "accounting": 30,
+                    "itm": 30,
+                    "statistics": 15
+                },
+                {
+                    "day": 5,
+                    "gpa": 2.53,
+                    "money": 40,
+                    "energy": 45,
+                    "happiness": 45,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 30,
+                    "itm": 45,
+                    "statistics": 15
+                },
+                {
+                    "day": 6,
+                    "gpa": 2.62,
+                    "money": 10,
+                    "energy": 10,
+                    "happiness": 15,
+                    "study_hours": 6,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -15,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 45,
+                    "itm": 60,
+                    "statistics": 30
+                },
+                {
+                    "day": 7,
+                    "gpa": 2.5,
+                    "money": 30,
+                    "energy": 40,
+                    "happiness": 25,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Friend's Birthday",
+                            "message": "You celebrated your friend's birthday.",
+                            "changes": {
+                                "money": -30,
+                                "happiness": 20
+                            }
+                        },
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 80,
+                    "accounting": 45,
+                    "itm": 75,
+                    "statistics": 30
+                },
+                {
+                    "day": 8,
+                    "gpa": 2.53,
+                    "money": 0,
+                    "energy": 35,
+                    "happiness": 30,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 45,
+                    "itm": 90,
+                    "statistics": 30
+                },
+                {
+                    "day": 9,
+                    "gpa": 2.44,
+                    "money": 0,
+                    "energy": 10,
+                    "happiness": 0,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -5,
+                                "happiness": 0
+                            }
+                        },
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 100,
+                    "statistics": 30
+                },
+                {
+                    "day": 10,
+                    "gpa": 1.99,
+                    "money": 0,
+                    "energy": 10,
+                    "happiness": 0,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -10,
+                                "happiness": 0
+                            }
+                        },
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 100,
+                    "statistics": 30
+                },
+                {
+                    "day": 11,
+                    "gpa": 1.97,
+                    "money": 90,
+                    "energy": 40,
+                    "happiness": 0,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 120,
+                    "accounting": 75,
+                    "itm": 100,
+                    "statistics": 30
+                },
+                {
+                    "day": 12,
+                    "gpa": 1.93,
+                    "money": 40,
+                    "energy": 35,
+                    "happiness": 20,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 30
+                },
+                {
+                    "day": 13,
+                    "gpa": 1.89,
+                    "money": 0,
+                    "energy": 10,
+                    "happiness": 0,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Unexpected Bill",
+                            "message": "An unexpected bill arrived.",
+                            "changes": {
+                                "money": -10
+                            }
+                        },
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -5,
+                                "happiness": 0
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 45
+                },
+                {
+                    "day": 14,
+                    "gpa": 1.87,
+                    "money": 50,
+                    "energy": 40,
+                    "happiness": 0,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 80,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 60
+                }
+            ],
+            "courses": {
+                "accounting": {
+                    "name": "Accounting",
+                    "code": "ACC",
+                    "color": "sage",
+                    "assignment": "Financial statements",
+                    "due_day": 6,
+                    "target": 45,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "itm": {
+                    "name": "ITM",
+                    "code": "ITM",
+                    "color": "rose",
+                    "assignment": "Application prototype",
+                    "due_day": 9,
+                    "target": 60,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "statistics": {
+                    "name": "Statistics",
+                    "code": "STAT",
+                    "color": "gold",
+                    "assignment": "Regression report",
+                    "due_day": 12,
+                    "target": 75,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 60,
+                    "assignment_status": "missed",
+                    "exam_status": "needs_review"
+                }
+            },
+            "unpaid_wages": 0,
+            "player_name": "ziyan",
+            "ending": "THE ACADEMIC CRISIS",
+            "finished_at": "2026-12-04T20:59:34+00:00"
+        },
+        {
+            "game_id": "dfec8ef5480e4226a17edda483e7281b",
+            "character_type": "The Scholar",
+            "gpa": 3.64,
+            "money": 60,
+            "energy": 45,
+            "happiness": 35,
+            "daily_records": [
+                {
+                    "day": 1,
+                    "gpa": 3.49,
+                    "money": 120,
+                    "energy": 60,
+                    "happiness": 30,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Bad Exam Result",
+                            "message": "Your exam was harder than expected.",
+                            "changes": {
+                                "gpa": -0.2,
+                                "happiness": -15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 40,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 2,
+                    "gpa": 3.53,
+                    "money": 90,
+                    "energy": 40,
+                    "happiness": 10,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 20,
+                    "statistics": 0
+                },
+                {
+                    "day": 3,
+                    "gpa": 3.18,
+                    "money": 40,
+                    "energy": 35,
+                    "happiness": 20,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 160,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 20,
+                    "statistics": 0
+                },
+                {
+                    "day": 4,
+                    "gpa": 3.14,
+                    "money": 170,
+                    "energy": 10,
+                    "happiness": 0,
+                    "study_hours": 6,
+                    "events": [
+                        {
+                            "name": "Bad Exam Result",
+                            "message": "Your exam was harder than expected.",
+                            "changes": {
+                                "gpa": -0.2,
+                                "happiness": 0
+                            }
+                        },
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -5,
+                                "happiness": 0
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 160,
+                    "accounting": 80,
+                    "itm": 60,
+                    "statistics": 0
+                },
+                {
+                    "day": 5,
+                    "gpa": 3.16,
+                    "money": 120,
+                    "energy": 70,
+                    "happiness": 20,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Free Coffee",
+                            "message": "Someone bought you a coffee!",
+                            "changes": {
+                                "energy": 15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 0
+                },
+                {
+                    "day": 6,
+                    "gpa": 3.28,
+                    "money": 70,
+                    "energy": 65,
+                    "happiness": 30,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 20
+                },
+                {
+                    "day": 7,
+                    "gpa": 3.35,
+                    "money": 100,
+                    "energy": 60,
+                    "happiness": 40,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 80,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 40
+                },
+                {
+                    "day": 8,
+                    "gpa": 3.42,
+                    "money": 70,
+                    "energy": 70,
+                    "happiness": 20,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -20,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 60
+                },
+                {
+                    "day": 9,
+                    "gpa": 3.54,
+                    "money": 20,
+                    "energy": 45,
+                    "happiness": 5,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -20,
+                                "happiness": -10
+                            }
+                        },
+                        {
+                            "name": "Financial Stress",
+                            "message": "Financial problems affected your happiness.",
+                            "changes": {
+                                "happiness": -15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 80
+                },
+                {
+                    "day": 10,
+                    "gpa": 3.29,
+                    "money": 0,
+                    "energy": 90,
+                    "happiness": 10,
+                    "study_hours": 0,
+                    "events": [],
+                    "unpaid_wages": 120,
+                    "wages_paid": 0,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 80
+                },
+                {
+                    "day": 11,
+                    "gpa": 3.33,
+                    "money": 130,
+                    "energy": 40,
+                    "happiness": 0,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Getting Sick",
+                            "message": "You got sick during finals.",
+                            "changes": {
+                                "energy": -30,
+                                "happiness": 0
+                            }
+                        },
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 160,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 100
+                },
+                {
+                    "day": 12,
+                    "gpa": 3.18,
+                    "money": 60,
+                    "energy": 50,
+                    "happiness": 40,
+                    "study_hours": 0,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 80,
+                    "itm": 80,
+                    "statistics": 100
+                },
+                {
+                    "day": 13,
+                    "gpa": 3.27,
+                    "money": 30,
+                    "energy": 30,
+                    "happiness": 20,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Extra Credit",
+                            "message": "Your professor awarded extra credit!",
+                            "changes": {
+                                "gpa": 0.15
+                            }
+                        },
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 100
+                },
+                {
+                    "day": 14,
+                    "gpa": 3.64,
+                    "money": 60,
+                    "energy": 45,
+                    "happiness": 35,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 80,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 100
+                }
+            ],
+            "courses": {
+                "accounting": {
+                    "name": "Accounting",
+                    "code": "ACC",
+                    "color": "sage",
+                    "assignment": "Financial statements",
+                    "due_day": 6,
+                    "target": 45,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "itm": {
+                    "name": "ITM",
+                    "code": "ITM",
+                    "color": "rose",
+                    "assignment": "Application prototype",
+                    "due_day": 9,
+                    "target": 60,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "statistics": {
+                    "name": "Statistics",
+                    "code": "STAT",
+                    "color": "gold",
+                    "assignment": "Regression report",
+                    "due_day": 12,
+                    "target": 75,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                }
+            },
+            "unpaid_wages": 0,
+            "player_name": "ziyan",
+            "ending": "THE FINALS SURVIVOR",
+            "finished_at": "2026-12-04T21:06:27+00:00"
+        },
+        {
+            "game_id": "ba28503ad05d4c08ab1fe348bb430e67",
+            "character_type": "The Hard Worker",
+            "gpa": 3.3,
+            "money": 105,
+            "energy": 30,
+            "happiness": 50,
+            "daily_records": [
+                {
+                    "day": 1,
+                    "gpa": 3.01,
+                    "money": 220,
+                    "energy": 20,
+                    "happiness": 85,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Friend's Birthday",
+                            "message": "You celebrated your friend's birthday.",
+                            "changes": {
+                                "money": -30,
+                                "happiness": 20
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 30,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 2,
+                    "gpa": 2.96,
+                    "money": 170,
+                    "energy": 65,
+                    "happiness": 90,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Extra Credit",
+                            "message": "Your professor awarded extra credit!",
+                            "changes": {
+                                "gpa": 0.15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 110,
+                    "wages_paid": 0,
+                    "accounting": 30,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 3,
+                    "gpa": 3.07,
+                    "money": 140,
+                    "energy": 75,
+                    "happiness": 70,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -20,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 110,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 4,
+                    "gpa": 3.02,
+                    "money": 275,
+                    "energy": 65,
+                    "happiness": 55,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Extra Credit",
+                            "message": "Your professor awarded extra credit!",
+                            "changes": {
+                                "gpa": 0.15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 165,
+                    "accounting": 60,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 5,
+                    "gpa": 3.05,
+                    "money": 225,
+                    "energy": 60,
+                    "happiness": 65,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 75,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 6,
+                    "gpa": 3.13,
+                    "money": 195,
+                    "energy": 90,
+                    "happiness": 55,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 110,
+                    "wages_paid": 0,
+                    "accounting": 90,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 7,
+                    "gpa": 3.24,
+                    "money": 330,
+                    "energy": 70,
+                    "happiness": 35,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 165,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 8,
+                    "gpa": 3.2,
+                    "money": 300,
+                    "energy": 50,
+                    "happiness": 15,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 9,
+                    "gpa": 3.14,
+                    "money": 190,
+                    "energy": 10,
+                    "happiness": 0,
+                    "study_hours": 6,
+                    "events": [
+                        {
+                            "name": "Unexpected Bill",
+                            "message": "An unexpected bill arrived.",
+                            "changes": {
+                                "money": -80
+                            }
+                        },
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -20,
+                                "happiness": 0
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 45,
+                    "statistics": 0
+                },
+                {
+                    "day": 10,
+                    "gpa": 2.94,
+                    "money": 120,
+                    "energy": 85,
+                    "happiness": 50,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Free Coffee",
+                            "message": "Someone bought you a coffee!",
+                            "changes": {
+                                "energy": 15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 45,
+                    "statistics": 0
+                },
+                {
+                    "day": 11,
+                    "gpa": 3.05,
+                    "money": 200,
+                    "energy": 45,
+                    "happiness": 20,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -20,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 110,
+                    "accounting": 100,
+                    "itm": 45,
+                    "statistics": 30
+                },
+                {
+                    "day": 12,
+                    "gpa": 3.04,
+                    "money": 170,
+                    "energy": 25,
+                    "happiness": 0,
+                    "study_hours": 6,
+                    "events": [
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 45,
+                    "statistics": 75
+                },
+                {
+                    "day": 13,
+                    "gpa": 3.07,
+                    "money": 100,
+                    "energy": 35,
+                    "happiness": 40,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 60,
+                    "statistics": 75
+                },
+                {
+                    "day": 14,
+                    "gpa": 3.3,
+                    "money": 105,
+                    "energy": 30,
+                    "happiness": 50,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 55,
+                    "accounting": 100,
+                    "itm": 75,
+                    "statistics": 75
+                }
+            ],
+            "courses": {
+                "accounting": {
+                    "name": "Accounting",
+                    "code": "ACC",
+                    "color": "sage",
+                    "assignment": "Financial statements",
+                    "due_day": 6,
+                    "target": 45,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "itm": {
+                    "name": "ITM",
+                    "code": "ITM",
+                    "color": "rose",
+                    "assignment": "Application prototype",
+                    "due_day": 9,
+                    "target": 60,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 75,
+                    "assignment_status": "missed",
+                    "exam_status": "ready"
+                },
+                "statistics": {
+                    "name": "Statistics",
+                    "code": "STAT",
+                    "color": "gold",
+                    "assignment": "Regression report",
+                    "due_day": 12,
+                    "target": 75,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 75,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                }
+            },
+            "unpaid_wages": 0,
+            "player_name": "xinyan",
+            "ending": "THE FINALS SURVIVOR",
+            "finished_at": "2026-12-05T03:52:10+00:00"
+        },
+        {
+            "game_id": "5ea1280b558c4d7a9f63385dfec08a55",
+            "character_type": "The Hard Worker",
+            "gpa": 2.87,
+            "money": 290,
+            "energy": 40,
+            "happiness": 35,
+            "daily_records": [
+                {
+                    "day": 1,
+                    "gpa": 3.26,
+                    "money": 270,
+                    "energy": 55,
+                    "happiness": 45,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Extra Credit",
+                            "message": "Your professor awarded extra credit!",
+                            "changes": {
+                                "gpa": 0.15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 30,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 2,
+                    "gpa": 3.29,
+                    "money": 140,
+                    "energy": 100,
+                    "happiness": 65,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Unexpected Bill",
+                            "message": "An unexpected bill arrived.",
+                            "changes": {
+                                "money": -80
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 45,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 3,
+                    "gpa": 3.3,
+                    "money": 110,
+                    "energy": 30,
+                    "happiness": 35,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 165,
+                    "wages_paid": 0,
+                    "accounting": 75,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 4,
+                    "gpa": 3.1,
+                    "money": 280,
+                    "energy": 45,
+                    "happiness": 45,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Getting Sick",
+                            "message": "You got sick during finals.",
+                            "changes": {
+                                "energy": -30,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 220,
+                    "accounting": 75,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 5,
+                    "gpa": 3.13,
+                    "money": 230,
+                    "energy": 40,
+                    "happiness": 55,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 55,
+                    "wages_paid": 0,
+                    "accounting": 90,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 6,
+                    "gpa": 2.88,
+                    "money": 200,
+                    "energy": 20,
+                    "happiness": 35,
+                    "study_hours": 0,
+                    "events": [],
+                    "unpaid_wages": 220,
+                    "wages_paid": 0,
+                    "accounting": 90,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 7,
+                    "gpa": 2.81,
+                    "money": 425,
+                    "energy": 15,
+                    "happiness": 45,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 275,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 8,
+                    "gpa": 2.61,
+                    "money": 395,
+                    "energy": 15,
+                    "happiness": 25,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Getting Sick",
+                            "message": "You got sick during finals.",
+                            "changes": {
+                                "energy": -30,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 110,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 9,
+                    "gpa": 2.72,
+                    "money": 365,
+                    "energy": 45,
+                    "happiness": 15,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Extra Credit",
+                            "message": "Your professor awarded extra credit!",
+                            "changes": {
+                                "gpa": 0.15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 110,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 10,
+                    "gpa": 2.53,
+                    "money": 315,
+                    "energy": 40,
+                    "happiness": 25,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Surprise Quiz",
+                            "message": "Your professor announced a surprise quiz.",
+                            "changes": {
+                                "gpa": -0.15
+                            }
+                        },
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 110,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 15
+                },
+                {
+                    "day": 11,
+                    "gpa": 2.64,
+                    "money": 345,
+                    "energy": 35,
+                    "happiness": 55,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Friend's Birthday",
+                            "message": "You celebrated your friend's birthday.",
+                            "changes": {
+                                "money": -30,
+                                "happiness": 20
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 110,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 45
+                },
+                {
+                    "day": 12,
+                    "gpa": 2.78,
+                    "money": 315,
+                    "energy": 15,
+                    "happiness": 35,
+                    "study_hours": 6,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 90
+                },
+                {
+                    "day": 13,
+                    "gpa": 2.84,
+                    "money": 285,
+                    "energy": 45,
+                    "happiness": 25,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 15,
+                    "statistics": 100
+                },
+                {
+                    "day": 14,
+                    "gpa": 2.87,
+                    "money": 290,
+                    "energy": 40,
+                    "happiness": 35,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 55,
+                    "accounting": 100,
+                    "itm": 30,
+                    "statistics": 100
+                }
+            ],
+            "courses": {
+                "accounting": {
+                    "name": "Accounting",
+                    "code": "ACC",
+                    "color": "sage",
+                    "assignment": "Financial statements",
+                    "due_day": 6,
+                    "target": 45,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "itm": {
+                    "name": "ITM",
+                    "code": "ITM",
+                    "color": "rose",
+                    "assignment": "Application prototype",
+                    "due_day": 9,
+                    "target": 60,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 30,
+                    "assignment_status": "missed",
+                    "exam_status": "needs_review"
+                },
+                "statistics": {
+                    "name": "Statistics",
+                    "code": "STAT",
+                    "color": "gold",
+                    "assignment": "Regression report",
+                    "due_day": 12,
+                    "target": 75,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                }
+            },
+            "unpaid_wages": 0,
+            "player_name": "ziyu",
+            "ending": "THE FINALS SURVIVOR",
+            "finished_at": "2026-12-05T03:59:29+00:00"
+        },
+        {
+            "game_id": "7c9eea26abf34beab7570f7f4d9713b6",
+            "character_type": "The Scholar",
+            "gpa": 3.91,
+            "money": 110,
+            "energy": 40,
+            "happiness": 15,
+            "daily_records": [
+                {
+                    "day": 1,
+                    "gpa": 3.57,
+                    "money": 120,
+                    "energy": 60,
+                    "happiness": 45,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 20,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 2,
+                    "gpa": 3.71,
+                    "money": 90,
+                    "energy": 20,
+                    "happiness": 15,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -20,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 120,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 3,
+                    "gpa": 3.26,
+                    "money": 40,
+                    "energy": 15,
+                    "happiness": 25,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.1
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 200,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 4,
+                    "gpa": 3.28,
+                    "money": 250,
+                    "energy": 45,
+                    "happiness": 15,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 240,
+                    "accounting": 60,
+                    "itm": 20,
+                    "statistics": 0
+                },
+                {
+                    "day": 5,
+                    "gpa": 3.3,
+                    "money": 200,
+                    "energy": 20,
+                    "happiness": 15,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -20,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 40,
+                    "statistics": 0
+                },
+                {
+                    "day": 6,
+                    "gpa": 3.39,
+                    "money": 150,
+                    "energy": 15,
+                    "happiness": 25,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 40,
+                    "statistics": 0
+                },
+                {
+                    "day": 7,
+                    "gpa": 3.14,
+                    "money": 210,
+                    "energy": 45,
+                    "happiness": 35,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Friend's Birthday",
+                            "message": "You celebrated your friend's birthday.",
+                            "changes": {
+                                "money": -30,
+                                "happiness": 20
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 120,
+                    "accounting": 100,
+                    "itm": 40,
+                    "statistics": 0
+                },
+                {
+                    "day": 8,
+                    "gpa": 3.3,
+                    "money": 180,
+                    "energy": 25,
+                    "happiness": 15,
+                    "study_hours": 6,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 80,
+                    "statistics": 20
+                },
+                {
+                    "day": 9,
+                    "gpa": 3.27,
+                    "money": 130,
+                    "energy": 10,
+                    "happiness": 15,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -10,
+                                "happiness": -10
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 20
+                },
+                {
+                    "day": 10,
+                    "gpa": 3.07,
+                    "money": 80,
+                    "energy": 55,
+                    "happiness": 35,
+                    "study_hours": 0,
+                    "events": [],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 20
+                },
+                {
+                    "day": 11,
+                    "gpa": 3.21,
+                    "money": 140,
+                    "energy": 35,
+                    "happiness": 35,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Friend's Birthday",
+                            "message": "You celebrated your friend's birthday.",
+                            "changes": {
+                                "money": -30,
+                                "happiness": 20
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 120,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 60
+                },
+                {
+                    "day": 12,
+                    "gpa": 3.4,
+                    "money": 110,
+                    "energy": 65,
+                    "happiness": 25,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 100
+                },
+                {
+                    "day": 13,
+                    "gpa": 3.47,
+                    "money": 60,
+                    "energy": 60,
+                    "happiness": 35,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 100
+                },
+                {
+                    "day": 14,
+                    "gpa": 3.91,
+                    "money": 110,
+                    "energy": 40,
+                    "happiness": 15,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 80,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 100
+                }
+            ],
+            "courses": {
+                "accounting": {
+                    "name": "Accounting",
+                    "code": "ACC",
+                    "color": "sage",
+                    "assignment": "Financial statements",
+                    "due_day": 6,
+                    "target": 45,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "itm": {
+                    "name": "ITM",
+                    "code": "ITM",
+                    "color": "rose",
+                    "assignment": "Application prototype",
+                    "due_day": 9,
+                    "target": 60,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "statistics": {
+                    "name": "Statistics",
+                    "code": "STAT",
+                    "color": "gold",
+                    "assignment": "Regression report",
+                    "due_day": 12,
+                    "target": 75,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                }
+            },
+            "unpaid_wages": 0,
+            "player_name": "ziyan",
+            "ending": "THE STRESSED STUDENT",
+            "finished_at": "2026-12-05T04:06:02+00:00"
+        },
+        {
+            "game_id": "e89613a1ad4944558370deeafea02367",
+            "character_type": "The Lucky Student",
+            "gpa": 3.51,
+            "money": 0,
+            "energy": 27,
+            "happiness": 48,
+            "daily_records": [
+                {
+                    "day": 1,
+                    "gpa": 3.11,
+                    "money": 170,
+                    "energy": 60,
+                    "happiness": 60,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 30,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 2,
+                    "gpa": 3.22,
+                    "money": 120,
+                    "energy": 55,
+                    "happiness": 70,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 40,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 3,
+                    "gpa": 3.02,
+                    "money": 14,
+                    "energy": 50,
+                    "happiness": 80,
+                    "study_hours": 0,
+                    "events": [
+                        {
+                            "name": "Unexpected Bill",
+                            "message": "An unexpected bill arrived.",
+                            "changes": {
+                                "money": -56
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 120,
+                    "wages_paid": 0,
+                    "accounting": 60,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 4,
+                    "gpa": 3.26,
+                    "money": 104,
+                    "energy": 30,
+                    "happiness": 60,
+                    "study_hours": 6,
+                    "events": [
+                        {
+                            "name": "Extra Credit",
+                            "message": "Your professor awarded extra credit!",
+                            "changes": {
+                                "gpa": 0.15
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 120,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 5,
+                    "gpa": 3.06,
+                    "money": 74,
+                    "energy": 60,
+                    "happiness": 50,
+                    "study_hours": 0,
+                    "events": [],
+                    "unpaid_wages": 80,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 0,
+                    "statistics": 0
+                },
+                {
+                    "day": 6,
+                    "gpa": 3.22,
+                    "money": 44,
+                    "energy": 26,
+                    "happiness": 23,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Assignment Deadline",
+                            "message": "An assignment is due sooner than expected.",
+                            "changes": {
+                                "energy": -14,
+                                "happiness": -7
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 120,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 30,
+                    "statistics": 0
+                },
+                {
+                    "day": 7,
+                    "gpa": 3.25,
+                    "money": 94,
+                    "energy": 36,
+                    "happiness": 63,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 120,
+                    "accounting": 100,
+                    "itm": 45,
+                    "statistics": 0
+                },
+                {
+                    "day": 8,
+                    "gpa": 3.36,
+                    "money": 8,
+                    "energy": 66,
+                    "happiness": 53,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Unexpected Bill",
+                            "message": "An unexpected bill arrived.",
+                            "changes": {
+                                "money": -56
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 75,
+                    "statistics": 0
+                },
+                {
+                    "day": 9,
+                    "gpa": 3.16,
+                    "money": 0,
+                    "energy": 46,
+                    "happiness": 18,
+                    "study_hours": 0,
+                    "events": [],
+                    "unpaid_wages": 120,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 75,
+                    "statistics": 0
+                },
+                {
+                    "day": 10,
+                    "gpa": 3.14,
+                    "money": 0,
+                    "energy": 76,
+                    "happiness": 0,
+                    "study_hours": 2,
+                    "events": [],
+                    "unpaid_wages": 160,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 75,
+                    "statistics": 15
+                },
+                {
+                    "day": 11,
+                    "gpa": 3.2,
+                    "money": 149,
+                    "energy": 56,
+                    "happiness": 20,
+                    "study_hours": 4,
+                    "events": [
+                        {
+                            "name": "Friend's Birthday",
+                            "message": "You celebrated your friend's birthday.",
+                            "changes": {
+                                "money": -21,
+                                "happiness": 20
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 200,
+                    "accounting": 100,
+                    "itm": 75,
+                    "statistics": 45
+                },
+                {
+                    "day": 12,
+                    "gpa": 3.36,
+                    "money": 99,
+                    "energy": 51,
+                    "happiness": 30,
+                    "study_hours": 4,
+                    "events": [],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 75,
+                    "statistics": 75
+                },
+                {
+                    "day": 13,
+                    "gpa": 3.4,
+                    "money": 69,
+                    "energy": 17,
+                    "happiness": 3,
+                    "study_hours": 6,
+                    "events": [
+                        {
+                            "name": "Exhaustion",
+                            "message": "Lack of rest made you sick.",
+                            "changes": {
+                                "energy": -14,
+                                "happiness": -7
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 90,
+                    "statistics": 100
+                },
+                {
+                    "day": 14,
+                    "gpa": 3.51,
+                    "money": 0,
+                    "energy": 27,
+                    "happiness": 48,
+                    "study_hours": 2,
+                    "events": [
+                        {
+                            "name": "Friend's Birthday",
+                            "message": "You celebrated your friend's birthday.",
+                            "changes": {
+                                "money": 0,
+                                "happiness": 20
+                            }
+                        },
+                        {
+                            "name": "Severe Stress",
+                            "message": "Stress affected your GPA.",
+                            "changes": {
+                                "gpa": -0.07
+                            }
+                        }
+                    ],
+                    "unpaid_wages": 0,
+                    "wages_paid": 0,
+                    "accounting": 100,
+                    "itm": 100,
+                    "statistics": 100
+                }
+            ],
+            "courses": {
+                "accounting": {
+                    "name": "Accounting",
+                    "code": "ACC",
+                    "color": "sage",
+                    "assignment": "Financial statements",
+                    "due_day": 6,
+                    "target": 45,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "itm": {
+                    "name": "ITM",
+                    "code": "ITM",
+                    "color": "rose",
+                    "assignment": "Application prototype",
+                    "due_day": 9,
+                    "target": 60,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                },
+                "statistics": {
+                    "name": "Statistics",
+                    "code": "STAT",
+                    "color": "gold",
+                    "assignment": "Regression report",
+                    "due_day": 12,
+                    "target": 75,
+                    "exam_day": 14,
+                    "exam_target": 75,
+                    "progress": 100,
+                    "assignment_status": "completed",
+                    "exam_status": "ready"
+                }
+            },
+            "unpaid_wages": 0,
+            "player_name": "junjie",
+            "ending": "THE BROKE STUDENT",
+            "finished_at": "2026-12-06T09:12:00+00:00"
+        }
+    ],
+    "updated_at": "2026-12-06T09:12:00+00:00"
+}
